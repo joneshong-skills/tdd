@@ -1,15 +1,10 @@
 ---
 name: tdd
-description: >-
-  This skill should be used when the user wants test-driven development,
-  says "TDD", "test-driven", "red green refactor", "write tests first",
-  "先寫測試", "測試驅動", "TDD 開發", "幫我用 TDD 做",
-  "enforce TDD", "TDD enforcer", "強制 TDD", "幫我守 TDD 紀律",
-  or when implementing features or fixing bugs test-first.
-  Use --strict flag for strict enforcement mode with violation detection.
+description: "tdd, test, driven, red, green, refactor, write, 先寫測試, 測試驅動, TDD 開發, 幫我用 TDD 做"
 version: 1.0.0
 tools: Bash, Read, Write, Edit, Grep, Glob
 argument-hint: "feature or behavior to implement [--strict]"
+disable-model-invocation: true
 ---
 
 # TDD — Test-Driven Development
