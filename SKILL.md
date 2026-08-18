@@ -4,7 +4,6 @@ description: "tdd, test, driven, red, green, refactor, write, 先寫測試, 測�
 version: 1.0.0
 tools: Bash, Read, Write, Edit, Grep, Glob
 argument-hint: "feature or behavior to implement [--strict]"
-disable-model-invocation: true
 ---
 
 # TDD — Test-Driven Development
